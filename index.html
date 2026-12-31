@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microgreens Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <section id="welcomeScreen" class="screen">
+            <p class="tag">THE MICROGREENS CHALLENGE</p>
+            <h1>Grow Your<br><span>Knowledge.</span></h1>
+            <p class="intro">Think you know everything about microgreens? Put your knowledge to the test.</p>
+            <div class="info">10 Questions &nbsp; • &nbsp; One Challenge</div>
+            <button id="startBtn">Start Quiz →</button>
+        </section>
+
+        <section id="quizScreen" class="screen hidden">
+            <div class="quiz-top">
+                <span>MICROGREENS CHALLENGE</span>
+                <span id="timer">00:00</span>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="questionNumber">QUESTION 1 OF 10</p>
+            <h2 id="questionText"></h2>
+
+            <div id="optionsContainer"></div>
+
+            <button id="nextBtn" disabled>Next Question →</button>
+        </section>
+
+        <section id="resultScreen" class="screen hidden">
+            <p class="tag">CHALLENGE COMPLETED</p>
+            <h1>Your <span>Results.</span></h1>
+
+            <div class="results-grid">
+                <div class="result-box">
+                    <strong id="score">0/10</strong>
+                    <span>Score</span>
+                </div>
+                <div class="result-box">
+                    <strong id="accuracy">0%</strong>
+                    <span>Accuracy</span>
+                </div>
+                <div class="result-box">
+                    <strong id="finalTime">00:00</strong>
+                    <span>Total Time</span>
+                </div>
+            </div>
+
+            <h3>Answer Review</h3>
+            <div id="reviewContainer"></div>
+
+            <button id="restartBtn">Try Again ↻</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
